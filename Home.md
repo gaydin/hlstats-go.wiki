@@ -1,0 +1,2 @@
+# HLStats-go docs
+
